@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+ai:
+  api:
+    key: ${OPENAI_API_KEY}
+google:
+  api:
+    key: ${GOOGLE_API_KEY}  
+huggingface:
+  api:
+    token: ${HF_TOKEN}
+    model: distilgpt2
+
+spring:
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        options:
+          model: qwen2:1.5b
+    timeout: 60s
+   
